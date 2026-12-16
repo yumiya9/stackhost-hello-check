@@ -1,11 +1,10 @@
 runtime:
   image: python:3.11-slim
 
-  commands:
-    package: ""
-      start: "python3 main.py"
+commands:
+  package: ""
+  start: "python3 main.py"
 
-      repository:
-        branch: main
-          auto_deploy: false
-          
+repository:
+  branch: main
+  auto_deploy: false
